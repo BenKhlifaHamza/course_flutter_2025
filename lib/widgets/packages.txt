@@ -1,0 +1,23 @@
+Service Packages :
+
+    *Firebase
+
+    *Sqflite
+
+Hardware Packages :
+
+    *Bluetooth
+
+    *Camera
+
+    *WiFi
+
+    *Google Map
+
+Shortcut Packages :
+
+    *NavigationBar + Animation
+
+    *PageView + Animation
+
+📌 Tous ces packages sont disponibles sur pub.dev
